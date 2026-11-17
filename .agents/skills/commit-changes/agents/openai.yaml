@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Commits organizados'
+  short_description: 'Revise, valide e separe mudanças em commits coesos'
+  default_prompt: 'Use $commit-changes para revisar as alterações do repositório atual, corrigir as falhas nas validações e criar commits organizados.'
