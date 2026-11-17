@@ -1,0 +1,31 @@
+{
+  "site": {
+    "title": "Résumé | Lucas Moura da Silva",
+    "language": "Language: {{language}}"
+  },
+  "menu": {
+    "title": "Menu",
+    "open": "Open menu",
+    "close": "Close menu",
+    "navigation": "Projects and contact",
+    "projects": "Projects",
+    "contact": "Contact",
+    "liveDemo": "Live Demo"
+  },
+  "resume": {
+    "title": "Lucas Moura da Silva’s résumé",
+    "loading": "Loading résumé…",
+    "error": "The résumé could not be displayed. Use the link to download the PDF.",
+    "download": "Download PDF",
+    "pageAlt": "Résumé page {{page}}",
+    "navigation": "Résumé pages",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {{page}} of {{total}}",
+    "spread": "Pages {{first}}–{{last}} of {{total}}",
+    "zoom": "Résumé zoom",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomReset": "Reset zoom. Current zoom: {{percentage}}%"
+  }
+}

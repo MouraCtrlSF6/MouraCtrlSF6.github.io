@@ -1,0 +1,17 @@
+@reference "../../styles.css";
+
+.menu-icon-button {
+  @apply grid size-12 cursor-pointer place-items-center rounded-lg bg-transparent hover:bg-current/10 focus-visible:outline-2 focus-visible:outline-offset-2;
+}
+
+.menu-section-title {
+  @apply mb-4 border-b border-white/20 pb-2 text-xl font-bold tracking-tight text-stone-50;
+}
+
+.menu-link {
+  @apply inline-flex min-h-11 items-center gap-2 rounded-full border border-white/20 px-3.5 py-2 text-sm font-medium hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-50;
+}
+
+.menu-link-primary {
+  @apply border-transparent bg-stone-50 text-stone-950 hover:bg-stone-200;
+}

@@ -1,0 +1,40 @@
+@reference "../../styles.css";
+
+.site-select-trigger {
+  @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-lg bg-transparent px-3 text-sm font-medium hover:bg-stone-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-700;
+}
+
+.site-select-content {
+  @apply z-30 min-w-40 overflow-hidden rounded-lg border border-stone-300 bg-white text-stone-900 shadow-lg;
+  max-height: var(--radix-select-content-available-height);
+  transform-origin: var(--radix-select-content-transform-origin);
+}
+
+.site-select-option {
+  @apply flex min-h-10 cursor-pointer items-center gap-2 rounded px-2 text-sm outline-none data-highlighted:bg-stone-100;
+}
+
+.site-select-scroll {
+  @apply grid h-6 place-items-center bg-white;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-select-content[data-state="open"] {
+    animation: select-enter 160ms ease-out both;
+  }
+
+  .site-select-content[data-state="closed"] {
+    animation: select-exit 120ms ease-in both;
+    pointer-events: none;
+  }
+}
+
+@keyframes select-enter {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes select-exit {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.96); }
+}

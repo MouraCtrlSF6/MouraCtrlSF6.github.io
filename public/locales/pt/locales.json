@@ -1,0 +1,31 @@
+{
+  "site": {
+    "title": "Currículo | Lucas Moura da Silva",
+    "language": "Idioma: {{language}}"
+  },
+  "menu": {
+    "title": "Menu",
+    "open": "Abrir menu",
+    "close": "Fechar menu",
+    "navigation": "Projetos e contato",
+    "projects": "Projetos",
+    "contact": "Contato",
+    "liveDemo": "Demonstração"
+  },
+  "resume": {
+    "title": "Currículo de Lucas Moura da Silva",
+    "loading": "Carregando currículo…",
+    "error": "Não foi possível exibir o currículo. Use o link para baixar o PDF.",
+    "download": "Baixar PDF",
+    "pageAlt": "Página {{page}} do currículo",
+    "navigation": "Páginas do currículo",
+    "previous": "Anterior",
+    "next": "Próxima",
+    "page": "Página {{page}} de {{total}}",
+    "spread": "Páginas {{first}}–{{last}} de {{total}}",
+    "zoom": "Zoom do currículo",
+    "zoomIn": "Aumentar zoom",
+    "zoomOut": "Diminuir zoom",
+    "zoomReset": "Restaurar zoom. Zoom atual: {{percentage}}%"
+  }
+}

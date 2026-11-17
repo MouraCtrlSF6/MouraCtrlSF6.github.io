@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Gmail",
+    "href": "mailto:lucassiyahoo.com.br@gmail.com",
+    "icon": "email"
+  },
+  {
+    "label": "LinkedIn",
+    "href": "https://www.linkedin.com/in/lucas-moura-se/",
+    "icon": "linkedin"
+  },
+  {
+    "label": "Instagram",
+    "href": "https://www.instagram.com/moura_lucas2015/",
+    "icon": "instagram"
+  }
+]
