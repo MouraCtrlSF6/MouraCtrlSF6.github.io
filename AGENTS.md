@@ -4,7 +4,7 @@
 
 `index.html` mounts the React app through `src/main.tsx`. The page layout lives in `src/app/` and the viewer in `src/modules/resume/`. `ResumeViewer.tsx` loads the PDF through React-PDF and PDF.js. `renderResumePage.ts` renders each page as a 2,400 px-wide PNG so the image survives the page-flipping library’s DOM cloning.
 
-`ResumeBook.tsx` uses `react-pageflip` for two-page spreads and `react-zoom-pan-pinch` for zoom and panning. Keep the animation layer absolutely positioned and clipped within the spread so it cannot change scroll dimensions. `src/styles.css` defines the responsive layout, including the desktop spread height of `55.1875rem` and `0.625rem` padding above and below. Radix UI icons accompany the footer controls. Replace `docs/Resume.pdf` at the same path to update the résumé and its download.
+`ResumeBook.tsx` uses `react-pageflip` for two-page spreads and `react-zoom-pan-pinch` for zoom and panning. Keep the animation layer absolutely positioned and clipped within the spread so it cannot change scroll dimensions. `src/styles.css` defines the responsive layout, including the desktop spread height of `55.1875rem` and `0.625rem` padding above and below. Radix UI icons accompany the footer controls. Replace `docs/Lucas Moura da Silva - Software Engineer.pdf` at the same path to update the résumé and its download.
 
 `docs/` holds the résumé PDF. Keep the favicon and project logos in `public/`. The sidebar lives in `src/modules/site-menu/`. Edit `ProjectsSection/projects.json` and `ContactSection/contacts.json` to update its entries. Set each project’s `logo` to a path relative to `public/`, such as `órbita-logo.svg`.
 
